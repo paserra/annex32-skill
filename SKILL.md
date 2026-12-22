@@ -1,4 +1,4 @@
-\---
+---
 
 name: annex32-basic
 description: Write, fix, explain and review programs in Annex32 BASIC (Annex32 WI-FI RDS by ciccioCB, manual 2.99.29) for ESP32, ESP32-S2/S3/C3 and M5Stack. Always use when Annex, Annex32, Annex RDS, .bas scripts for ESP32, or commands such as PIN.MODE, WIFI.CONNECT, ONHTMLCHANGE, BUTTON$, TFT., LVGL., NEO., NEOSCROLL., MQTT., ESPNOW., IOBUFF. appear. Also use to choose supported hardware, sensors or displays and to translate Arduino/MicroPython code into Annex.
