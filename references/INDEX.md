@@ -1,0 +1,234 @@
+# Index of reference files
+To find a command: `grep -rn "NAME.COMMAND" references/`, then open the file and read the whole block (Description / Arguments / Return / examples).
+Names listed are detected automatically at the start of lines: the list is not exhaustive, the text is the only source.
+
+## references/language/01-introduction-interpreter.md  (11 KB)
+Manual section: Introduction:
+Detected names: NOTE, GOSUB, END, RETURN
+
+## references/language/02-variables-arrays-scope.md  (7 KB)
+Manual section: Variables:
+Detected names: NUM, OPTION.BASE, DIM, ABC$, LBOUND, UBOUND, PRINT, END, SUB, LOCAL
+
+## references/language/03-operators-keywords-control-flow.md  (13 KB)
+Manual section: OPERATORS AND PRECEDENCE
+Detected names: OPERATORS, AND, ELSE, END, ELSEIF, PRINT, FOR, NEXT, WHILE, WEND, LOOP, SELECT, CASE, GOTO, GOSUB, RETURN, DATA, READ, EXIT, SUB, LOCAL, VAR
+
+## references/language/04-error-handling.md  (2 KB)
+Manual section: ERRORS HANDLING
+Detected names: ERRORS, FUNCTIONS, COMMANDS, ONERROR, CONSTANT, BAS.ERRLINE, BAS.ERRNUM, BAS.ERRMSG$
+
+## references/system/01-web-html-objects.md  (7 KB)
+Manual section: HOW the interpreter works with the HTML code and Objects :
+Detected names: HOW, HTML, CLS, CSS, RETURN, PRINT, REFRESH
+
+## references/system/02-timers-events.md  (9 KB)
+Manual section: TIMERS
+Detected names: TIMERS, EVENTS, CLS, HTML, serial2.mode, udp.begin, udp.write, ONWGETASYNC, WGETASYNC, PWM.SETUP, PWM.OUT, espnow.begin, espnow.add_peer, espnow.write
+
+## references/system/03-wifi-autorun-sleep-time.md  (11 KB)
+Manual section: WiFI CONNECTIONS
+Detected names: WIFI.CONNECT, IMPORTANT, WIFI.POWER, WIFI.SCAN, VALUE, OPTION.MAC, PROGRAM, RECOVERY, SLEEP, ESP32, GPIO, BAS.RTCMEM$, DATE, SETTIME, DATEUNIX
+
+## references/system/04-file-system.md  (6 KB)
+Manual section: FAT32 File System
+Detected names: FAT32, FUNCTIONS, FILE.COPY, FILE.DELETE, FILE.EXISTS, FILE.RENAME, FILE.SIZE, FILE.MKDIR, FILE.RMDIR, FILE.DIR$, FILE.READ$, FILE.APPEND, FILE.SAVE, FILE.WRITE, FILE.FROMBASE64, FILE.TOBASE64, FILE.SAVE_IOBUFF, FILE.WRITE_IOBUFF, FILE.APPEND_IOBUFF, FILE.READ_IOBUFF, file.save, file.append, FILE.DOWNLOAD
+
+## references/system/05-io-buffers.md  (35 KB)
+Manual section: I/O BUFFERS
+Detected names: IOBUFF.DIM, IOBUFF.DESTROY, IOBUFF.LEN, IOBUFF.READ, IOBUFF.WRITE, UDP, SERIAL, SERIAL2, FILE, I2C, SPI, UDP.READ_IOBUFF, SERIAL.READ_IOBUFF, SERIAL2.READ_IOBUFF, FILE.READ_IOBUFF, I2C.READ_IOBUFF, SPI.READ_IOBUFF, UDP.WRITE_IOBUFF, SERIAL.WRITE_IOBUFF, SERIAL2.WRITE_IOBUFF, FILE.SAVE_IOBUFF, FILE.WRITE_IOBUFF, FILE.APPEND_IOBUFF, I2C.WRITE_IOBUFF, SPI.WRITE_IOBUFF, UDP.REPLY_IOBUFF, SPI.REPLY_IOBUFF, IOBUFF.FROMSTRING, IOBUFF.TOSTRING$, PRINT, IOBUFF.FROMHEX, IOBUFF.TOHEX$, IOBUFF.TOBASE64, IOBUFF.FROMBASE64, IOBUFF.ENCRYPT, IOBUFF.DECRYPT, IObuff.FromString, CRC, IOBUFF.CRC, IObuff.bit ...
+
+## references/libraries/email.md  (2 KB)
+Manual section: Email Functionality in Annex
+Detected names: SMTP, EMAIL.SETUP, EMAIL, EMAILASYNC
+
+## references/hardware/01-gpio-pin-interrupt-adc.md  (12 KB)
+Manual section: WIRING
+Detected names: WIRING, PIN, DIGITAL, PIN.MODE, PIN.STRENGTH, PIN.SHIFTOUT, PIN.SHIFTIN, pin.mode, INTERRUPT, GPIO, TOUCH, ESP32, PIN.DAC
+
+## references/hardware/02-pwm-servo.md  (5 KB)
+Manual section: Hardware interfaces:
+Detected names: PWM, RESOLUTION, PWM.SETUP, PWM.OUT, NOTE, SERVO, PWM.TONE
+
+## references/hardware/03-i2s-speaker-spdif.md  (2 KB)
+Manual section: I2S BUS
+Detected names: I2S, UDA1334A, PCM5102A, SPEAKER, SPDIF, PLAY.SETUP
+
+## references/hardware/04-i2c.md  (6 KB)
+Manual section: I2C BUS
+Detected names: I2C, I2C.SETUP, I2C.READREGBYTE, i2c.begin, PCF8574, i2c.write, i2c.end, i2c.reqfrom, ADS1115, i2c.setup, iobuff.dim, i2c.write_iobuff, i2c.read_iobuff, MCP23017, IODIRA, GPINTENA, INTCONA, GPPUA, INTCAPA, OLATA, i2C.WriteRegByte, I2C.WriteRegByte
+
+## references/hardware/05-spi.md  (5 KB)
+Manual section: SPI BUS
+Detected names: SPI, SIGNAL, SCLK, MISO, MOSI, SPI.SETUP, SPI.CSPIN, spi.setup, MCP23S17, IODIRA, GPINTENA, INTCONA, GPPUA, INTCAPA, OLATA
+
+## references/hardware/06-can.md  (10 KB)
+Manual section: CAN BUS
+Detected names: CAN, CAN.SETUP, NORMAL, LISTEN, ONLY, CAN.INIT, PRINT, CAN.STOP, CAN.WRITE, CAN.WRITE_IOBUFF, IOBUFFER, ONCANBUS, CAN.IDENT, CAN.FLAGS, CAN.LEN, CAN.BYTE, CAN.READ_IOBUFF, iobuff.dim, iobuff.read, CANBUS, CAN.BUF_IDENT, CAN.BUF_LEN, CAN.BUF_FLAGS, CAN.BUF_BYTE, CAN.BUF_CLEAR, can.BUF_BYTE
+
+## references/hardware/07-rmt.md  (34 KB)
+Manual section: RMT Module
+Detected names: RMT, LED, ESP32, RMT.SETUP_TX, RMT.WRITE, RMT.ENCODE, RMT.SETUP_RX, RMT.READ, RMT.DECODE, RMT.ADD_GROUP, RMT.DEL_GROUP, RMT.END, RMT.Setup_TX, rmt.ENCODE, rmt.add_group, pin.mode, rmt.Setup_RX, rmt.decode
+
+## references/hardware/08-counters-encoder.md  (4 KB)
+Manual section: COUNTERS
+Detected names: COUNTERS, COUNTER.SETUP, PIN.MODE, COUNTER.RESET, ROTARY, ENCODER.SETUP, ENCODER.COUNT, ENCODER.RESET, ENCODER.SETVALUE, ENCODER.SETFILTER
+
+## references/libraries/pid.md  (3 KB)
+Manual section: PID controllers
+Detected names: PID, PIDx.INIT, PIDx.SETMODE, PIDx.LIMITS, PIDx.PERIOD, PIDx.PARAMS, PID1.INIT, PID1.LIMITS, PID1.PARAMS, pin.mode, counter.setup
+
+## references/libraries/audio-player-speech-synthesis.md  (11 KB)
+Manual section: SOUND PLAYER
+Detected names: SOUND, PLAY.SETUP, PLAY.MP3, PLAY.WAV, PLAY.SEEK, PLAY.POS, PLAY.STREAM, PLAY.ISPLAYING, VALUE, PLAY.STOP, PLAY.VOLUME, PLAY.VU_L, PLAY.VU_AVERAGE, ONPLAY, play.message$, SPEECH, C64, PLAY.SPEAK, VOWELS, DIPHTHONGS, SPECIAL, PLAY.VOICE, PLAY.voiceRSS
+
+## references/libraries/audio-mixer-tones.md  (7 KB)
+Manual section: New AUDIO Engine
+Detected names: PLAY.MIXER.SETUP, PLAY.MIXER.MP3, PLAY.MIXER.WAV, PLAY.MIXER.MOD, PLAY.MIXER.STOP, PLAY.MIXER.TONE, PLAY.TONE, PLAY.MIXER.VOLUME, PLAY.MIXER.PRELOAD, PLAY.MIXER.PRELOAD_CLEAR, OPTION.I2S, FOR, PAUSE, NEXT
+
+## references/hardware/vs1053.md  (5 KB)
+Manual section: VS1053B Audio Decoder
+Detected names: VS1053B, VS1053.SETUP, VS1053.PLAY, FILE, MP3, AAC, WAV, MPEG, FLAC, OGG, MIDI, VS1053.STREAM, VS1053.VOICE, VS1053.STOP, VS1053.VOLUME, VS1053.RESET, VS1053.INIT, VS1053.WRITE, VS1053.READ, VS1053.MIDI_CMD, VS1053.NOTE_ON, VS1053.NOTE_OFF, vs1053.setup, vs1053.volume, vs1053.init, vs1053.midi_cmd, vs1053.note_on, vs1053.note_off
+
+## references/hardware/display-lcd-oled-st7920.md  (9 KB)
+Manual section: LCD DISPLAY USING I2C
+Detected names: LCD, PCF8574, BIT, I2C.SETUP, LCD.INIT, LCD.CLS, LCD.PRINT, LCD.OFF, LCD.ON, LCD.CUSTOM, LCD.print, LCD.WRITE, OLED, OLED.INIT, OLED.CLS, OLED.FONT, OLED.COLOR, OLED.PRINT, ST7920, ST7920.INIT, ST7920.CLS, ST7920.FONT, ST7920.COLOR, ST7920.PRINT
+
+## references/hardware/rtc-pca9685.md  (2 KB)
+Manual section: RTC module
+Detected names: RTC, RTC.DATE$, RTC.TIME$, RTC.SETTIME, I2C.SETUP, PCA9685, PCA9685.SETUP, PCA9685.SETFREQ, PCA9685.PWM, MINX, MINY, WHILE, PAUSE, PRINT, WEND, END
+
+## references/hardware/display-tm1637-tm1638-max7219.md  (8 KB)
+Manual section: TM1637 display module
+Detected names: TM1637, TM1637.SETUP, TM1637.PRINT, TM1638, TM1638.BUTTONS, TM1638.PRINT, TM1638.SETUP, TM1638.LEDS, MAX7219, MAXDISPLAY.SETUP, MAXDISPLAY.PRINT, MAXSCROLL.SETUP, MAXSCROLL.PRINT, MAXSCROLL.NEXT, MAXSCROLL.TEXT, MAXSCROLL.SHOW, MAXSCROLL.SCROLL, MAXSCROLL.OSCILLATE, TIMER0, WAIT, RETURN
+
+## references/hardware/neopixel-strips.md  (6 KB)
+Manual section: NeoPixel WS2812B led strips
+Detected names: FUNCTIONS, NEO.SETUP, NEO.STRIP, NEO.PIXEL, NEO.RGB, NEO.GETPIXEL, NEO.ROTATELEFT, NEO.ROTATERIGHT, NEO.SHIFTLEFT, NEO.SHIFTRIGHT, NEO.REFRESH, NEO.DIM, NEO.LIGHTEN, NEO.DARKEN, NEO.LINEARBLEND, NEO.BILINEARBLEND, FOR, PAUSE, NEXT
+
+## references/hardware/neoscroll-ws2812-matrix.md  (11 KB)
+Manual section: NeoPixel based WS2812b Dot Matrix DIsplay
+Detected names: LAYOUT, NEOSCROLL.SHOW, FUNCTIONS, NEOSCROLL.SETUP, NEOSCROLL.DELETE, NEOSCROLL.FILL, NEOSCROLL.TEXT.POS, NEOSCROLL.TEXT.FONT, NEOSCROLL.TEXT.BRIGHTNESS, NEOSCROLL.BRIGHTNESS, NEOSCROLL.PRINT, NEOSCROLL.SPRITESHEET, NEOSCROLL.SPRITE, NEOSCROLL.LIMITS, NEOSCROLL.SYNC, NEOSCROLL.MODE, NEOSCROLL.SCROLL, LIMITS.c, NEOSCROLL.OSCILLATE, NEOSCROLL.X, NEOSCROLL.Y, neoscroll.setup, neoscroll.fill, neoscroll.show, neoscroll.print, neoscroll.text.pos, neoscroll.mode, neoscroll.sync, neoscroll.limits, tft.loadfont, neoscroll.spritesheet, neoscroll.sprite, neoscroll.text.font
+
+## references/hardware/hub75-dmamatrix.md  (6 KB)
+Manual section: HUB75 Matrix Displays - DMAMATRIX
+Detected names: HUB75, DMAMATRIX, FUNCTIONS, DMAMATRIX.INIT, DMAMATRIX.SETUP, DMA, DMAMATRIX.DELETE, DMAMATRIX.FILL, DMAMATRIX.TEXT.POS, GFX, DMAMATRIX.TEXT.FONT, DMAMATRIX.TEXT.COLOR, DMAMATRIX.SHOW, DMAMATRIX.TEXT.BRIGHTNESS, DMAMATRIX.BRIGHTNESS, DMAMATRIX.PRINT, DMAMATRIX.SPRITESHEET, DMAMATRIX.SPRITE, DMAMATRIX.LIMITS, DMAMATRIX.SYNC, DMAMATRIX.MODE, DMAMATRIX.SCROLL, LIMITS.c, DMAMATRIX.OSCILLATE, DMAMATRIX.PIXEL, DMAMATRIX.LINE, DMAMATRIX.CIRCLE, DMAMATRIX.RECT, DMAMATRIX.X, DMAMATRIX.Y, DMAMATRIX.POSX, DMAMATRIX.POSY, DMAMATRIX.PLAYGIF, DMAMATRIX.LOADGIF, DMAMATRIX.FRAMEGIF
+
+## references/hardware/sd-card.md  (0 KB)
+Manual section: SD CARD ADAPTER
+
+## references/libraries/tft-controllers-touch-fonts-qr.md  (19 KB)
+Manual section: TFT DISPLAY ILI9341
+Detected names: TFT, TFT.INIT, TFT.SETFREQ, TFT.FILL, BLACK, MAROON, DARKGREY, RED, ORANGE, GOLD, TFT.TEXT.COLOR, Tft.init, tft.fill, tft.circle, TFT.SAVE, TBD, OLED, TOUCH.READ, TOUCH.RAW, TOUCH.RESET, TOUCH.THRESHOLD, TOUCH.AVERAGE, TOUCH.DELAY, TOUCH.X, TOUCH.Y, TOUCH.Z, touch.read, OPTION.TOUCH, I2C.SETUP, TOUCH.INIT, touch.init, TFT.TEXT.FONT, TFT.TEXT.SIZE, TFT.LOADFONT, TFT.PRINT, TFT.TEXT.DRAW, TFT.TEXT.ALIGN, TFT.TEXT.PADDING, NOTE, VALUE ...
+
+## references/libraries/legacy-gui-tft.md  (14 KB)
+Manual section: GRAPHIC GUI for TFT
+Detected names: GRAPHIC, gui.init, gui.setevent, gui.autorefresh, gui.settext, TXT1, GUI.SetText, GUI.Textline, GUI, gui.TextLine, gui.Button, gui.Image, gui.ButtonImage, gui.CheckBox, gui.Slider, gui.ProgressBar, gui.Ramp, gui.Gauge, gui.Box, gui.Circle, gui.Rect, gui.Line, GUI.TEXTAREA, TFT, GUI.GETTEXT, GUI.VISIBLE, gui.GetValue, gui.Target, gui.INIT, Gui.Init, gui.REDRAW, Gui.Redraw, gui.REFRESH, Gui.Refresh, gui.AUTOREFRESH, Gui.AutoRefresh, gui.SETVALUE, Gui.SetValue, gui.SETTEXT, Gui.SetText ...
+
+## references/libraries/lovyangfx-tft.md  (28 KB)
+Manual section: LovyanGFX Graphics Library
+Detected names: GFX, TFT.RGB, TFT, TFT.COLOR, BLACK, NAVY, DARKGREEN, DARKCYAN, MAROON, PURPLE, OLIVE, LIGHTGREY, DARKGREY, BLUE, GREEN, CYAN, RED, MAGENTA, YELLOW, WHITE, ORANGE, GREENYELLOW, PINK, BROWN, GOLD, SILVER, SKYBLUE, VIOLET, TFT.WIDTH, TFT.SPRITE.WIDTH, TFT.HEIGHT, TFT.SPRITE.HEIGHT, TFT.GETPIXEL, TFT.SPRITE.GETPIXEL, TFT.SIZE, TFT.FRAMEGIF, TFT.LOADFONT, TFT.INIT, TFT.INVERT, TFT.SETFREQ ...
+
+## references/libraries/lvgl-1-concepts-startup-widgets.md  (62 KB)
+Manual section: LVGL - Light and Versatile Graphics Library
+Detected names: LVGL, LVGL.SET_BG_COLOR, LVGL.SET_BG_OPA, LVGL.INIT, BLACK, NAVY, DARKGREEN, DARKCYAN, MAROON, PURPLE, OLIVE, LIGHTGREY, DARKGREY, BLUE, GREEN, CYAN, RED, MAGENTA, YELLOW, WHITE, ORANGE, GREENYELLOW, PINK, BROWN, GOLD, SILVER, SKYBLUE, VIOLET, LVGL.SET_THEME, LVGL.SET_TEXT, LVGL.LABEL, LVGL.REFRESH, LVGL.START, RTOS, LVGL.STOP, LVGL.RESET, LVGL.DEBUG, LVGL.CLEAN, LVGL.DELETE, LVGL.SCREEN ...
+
+## references/libraries/lvgl-2-properties-styles-input.md  (33 KB)
+Manual section: LVGL.LOAD_FONT path$, fontnum
+Detected names: LVGL.LOAD_FONT, LVGL, LVGL.SET_FONT, LVGL.SET_BG_ANGLES, LVGL.SET_BG_COLOR, LVGL.SET_BG_OPA, LVGL.SET_BG_COLOR_GRADIENT, LVGL.SET_BG_OPA_GRADIENT, LVGL.SET_BORDER_COLOR, LVGL.SET_BORDER_SIDE, LVGL.SET_BORDER_WIDTH, LVGL.SET_OUTLINE_COLOR, LVGL.SET_OUTLINE_WIDTH, LVGL.SET_OUTLINE_PAD, LVGL.SET_CLIP_CORNER, LVGL.SET_ARC_COLOR, LVGL.SET_ARC_OPA, LVGL.SET_LINE_COLOR, LVGL.SET_LINE_OPA, LVGL.SET_FLEX_ALIGN, LVGL.SET_FLEX_FLOW, LVGL.SET_HEIGHT, LVGL.SET_IMAGE_OPA, LVGL.SET_IMAGE_RECOLOR, LVGL.SET_IMAGE_RECOLOR_OPA, LVGL.SET_LAYER, LVGL.SET_LENGTH, LVGL.SET_LINE_ROUNDED, LVGL.SET_LINE_WIDTH, LVGL.SET_MARGIN, LVGL.SET_MODE, LVGL.SET_PAD, LVGL.SET_PAD_GAP, LVGL.SET_POS, LVGL.GET_X, LVGL.GET_Y, LVGL.GET_WIDTH, LVGL.GET_HEIGHT, LVGL.PCT, LVGL.SET_RANGE ...
+
+## references/libraries/lvgl-3-tables-enums.md  (25 KB)
+Manual section: LVGL Tables
+Detected names: LVGL
+
+## references/hardware/vga-usb-hid.md  (14 KB)
+Manual section: VGA DISPLAY INTERFACE
+Detected names: VGA, OPTION.VGAPINOUT, OPTION.VGAMODE, USB, USB.SETUP, USB.Setup, USB.START, USB.TYPETEXT, USB.KEYPRESS, USB.KEYRELEASE, USB.KEYRELEASEALL, USB.MOUSEMOVE, USB.MOUSECLICK, USB.MOUSEPRESS, USB.MOUSERELEASE
+
+## references/hardware/infrared.md  (2 KB)
+Manual section: INFRARED INTERFACE
+Detected names: INFRARED, IR.INIT, ONINFRARED, PRINT, RETURN, IR.SEND, VALUE, ir.init, i2c.setup, ir.get$, i2c.begin, i2c.write, i2c.end
+
+## references/hardware/environmental-sensors.md  (21 KB)
+Manual section: ULTRASONIC DISTANCE SENSOR HC-SR04
+Detected names: ULTRASONIC, DHT, DHT.SETUP, DHT.TEMP, DHT.HUM, DHT.HEATINDEX, DS18B20, TEMPR$, BITS, BNO055, BNO055.SETUP, BNO055.HEADING, BNO055.PITCH, BNO055.ROLL, BNO055.VECTOR, BNO055.CALIB, I2C.SETUP, BME280, BME280.SETUP, BME280.ALT, BME280.HUM, BME280.QFE, BME280.QNH, BME280.TEMP, BME680, BSEC, FUNCTIONS, BME680.BEGIN, BME680.SETUP, BME680.SAVE_STATE, BME680.LOAD_STATE, BME680.SET_OFFSET, BME680.RUN, BME680.TEMP, BME680.RAW_TEMP, BME680.HUM, BME680.RAW_HUM, BME680.PRESS, BME680.IAQ, BME680.STATIC_IAQ ...
+
+## references/hardware/rfid-fingerprint.md  (23 KB)
+Manual section: RFID MFRC522 RFID cards reader
+Detected names: RFID, VALUE, ONRFID, RFID.NUID$, RFID.TYPE$, TYPE, PICC, MIFARE, SAK, MESSAGE, FINGER.BEGIN, WLOG, FINGER.EMPTY, FINGER.GETPARAM, FINGER.SETLED, FINGER.SETBAUD, FINGER.SETSECURITY, FINGER.GETIMAGE, FINGER.GENCHAR, FINGER.CREATEMODEL, FINGER.STOREMODEL, FINGER.DELETEMODEL, FINGER.GETMODELCOUNT, FINGER.GETINDEXTABLE, FINGER.GETFREEINDEX, FINGER.UPLOADIMAGE, FINGER.SEARCH, FINGER.FASTSEARCH, FINGER.IDENT, FINGER.CONFIDENCE, FINGER.LASTRETURNCODE, FINGER.MESSAGE$, LOOP, PAUSE, ELSE, ENDIF
+
+## references/hardware/vl53l0x-hx711-si5351-stepper.md  (10 KB)
+Manual section: VL53L0X TOF (Time Of Flight) Distance Sensor
+Detected names: VL53L0X, VL53L0X.INIT, VL53L0X.SETRANGE, VL53L0X.SETACCURACY, VL53L0X.DISTANCE, VL53L0X.DISTANCE_N, VL53L0X.SetAccuracy, VL53L0X.SetRange, VL53L0X.CUSTOM, HX711, SI5351, FUNCTIONS, SI5351.INIT, CAPACITOR, SI5351.CALIB, SI5351.SETFREQ, SI5351.SETFREQ_MAN, SI5351.STRENGTH, DRIVE, SI5351.PHASE, SI5351.RESET_PLL, SI5351.ENABLE, SI5351.INVERT, SI5351.LOAD, SDA, SCL, I2C.SETUP, si5351.init, si5351.calib, si5351.setfreq, si5351.phase, si5351.reset_pll, si5351.invert, si5351.enable, si5351.strength, counter.init, STEP, STEPPER.SETUP, STEPPER.SETPARAM, STEPPER.SETPOSITION ...
+
+## references/hardware/imu-mpu-fusion.md  (11 KB)
+Manual section: MPU9250
+Detected names: MPU9250, I2C.Setup, LEVEL, GND, VCC, INDEX, FUSION.Init, MPU6500, MPU6886, IMU, FUSION.INIT, FUSION.MADGWICK, FUSION.MAHONY, AXIS, FUSION.BETA, FUSION.ZETA, FUSION.Kp, FUSION.Ki, FUSION.Beta, FUSION.Madgwick
+
+## references/libraries/ethernet-ftp-http-wget.md  (10 KB)
+Manual section: ETHERNET Module W5500
+Detected names: ETHERNET, DHCP, ETHERNET.UDP.BEGIN, WEB, ETHERNET.SERVER.BEGIN, ETHERNET.SERVER.STOP, ETHERNET.SERVER.GETURL$, ETHERNET.SERVER.GETARG$, ETHERNET.SERVER.RETURN, ONETHERNETUDP, ONETHERNETURL, FTP, BAS.FTP$, jsonplaceholder.typicode.com, ONWGETASYNC, WGETASYNC
+
+## references/libraries/mqtt.md  (19 KB)
+Manual section: MQTT Client
+Detected names: MQTT, FILE.READ$, FUNCTIONS, MQTT.Setup, MQTT.Certif, MQTT.PSK, MQTT.LWT, MQTT.Connect, MQTT.Disconnect, MQTT.Publish, MQTT.Subscribe, MQTT.UnSubscribe, MQTT.Connected, MQTT.Status, MQTT.Message$, MQTT.Topic$, MqttBroker.Setup, MqttBroker.Start, MqttBroker.Stop, MqttBroker.Restart, MqttBroker.Publish, MqttBroker.Subscribe, PRINT, ELSEIF, ENDIF, MqttBroker.UnSubscribe, MqttBroker.ListTopics, MqttBroker.ClearTopics, MqttBroker.ListClients, RETURN
+
+## references/libraries/espnow.md  (8 KB)
+Manual section: ESP-NOW
+Detected names: FUNCTIONS, EspNow.Begin, EspNow.Stop, EspNow.Add_Peer, EspNow.Del_Peer, EspNow.Write, STRING, EspNow.READ$, ESPNow.REMOTE$, ESPNow.ERROR$, EVENTS, espnow.add_peer, espnow.write
+
+## references/libraries/ble.md  (9 KB)
+Manual section: BLUETOOTH Low Energy (BLE)
+Detected names: BLUETOOTH, BLE, BLUETOOTH.SETUP, BLUETOOTH.CLEAR, BLUETOOTH.DELETE, BLUETOOTH.POWER, BLUETOOTH.WRITE, BLUETOOTH.READ$, BLUETOOTH.LEN, BLUETOOTH.CONNECTED, BLUETOOTH.STATUS, BLUETOOTH.WRITE_IOBUFF, BLUETOOTH.READ_IOBUFF, BLUETOOTH.SCAN, BLUETOOTH.SCANRESULT$, BLUETOOTH.CLIENT, BLUETOOTH.CLWRITE, BLUETOOTH.CLWRITE_IOBUFF, ONBLUETOOTH, bluetooth.setup, IOBUFF.DIM, bluetooth.write, bluetooth.read_iobuff, bluetooth.scan, bluetooth.clear, bluetooth.client, bluetooth.READ_IOBUFF
+
+## references/libraries/telegram.md  (3 KB)
+Manual section: TELEGRAM (messenger) support
+Detected names: TELEGRAM, TELEGRAM.SetToken, TELEGRAM.SetMode, TELEGRAM.SetWait, TELEGRAM.getUpdatesAsync, telegram.settoken, telegram.setwait, telegram.setmode, telegram.GetUpdatesAsync
+
+## references/libraries/lora.md  (5 KB)
+Manual section: LORA
+Detected names: LORA, FUNCTIONS, LoRa.Setup, LoRa.Begin, LoRa.End, LoRa.BeginPacket, LoRa.Print, LoRa.EndPacket, LoRa.Receive, LoRa.RSSI, LoRa.SNR, LoRa.Idle, LoRa.Sleep, LoRa.TXpower, LoRa.SpreadFactor, LoRa.SignalBandwidth, LoRa.CodingRate, LoRa.PreambleLen, LoRa.SyncWord, LoRa.EnableCRC, LoRa.Message$, pin.mode, I2C.SETUP, Oled.Init, Oled.Cls, Oled.Font, Oled.Color, Oled.Print, Oled.Refresh
+
+## references/libraries/modbus.md  (12 KB)
+Manual section: Modbus
+Detected names: MODBUS.CONNECT, MODBUS.DISCONNECT, MODBUS.REQUEST, FUNCTION, MODBUS.SetupRTU, MODBUS.requestRTU, TCP, modbus.connect, modbus.request, MODBUS, modbus.setupRTU, modbus.requestRTU
+
+## references/hardware/si4732-radio.md  (8 KB)
+Manual section: SI4732 Receiver Support (ATS-MINI Radio Module)
+Detected names: SI4732, RDS, SI4732.RDS_BEGIN, SI4732.SET_VOLUME, SI4732.SET_FREQUENCY, SI4732.SET_BFO, SI4732.SET_FM, SI4732.SET_AM, SI4732.SET_LSB, SI4732.SET_USB, SI4732.SET_LIMITS, SI4732.SEEK, SSB, SI4732.SET_AVC, SI4732.SET_BANDWIDTH, SI4732.SET_FMDEEMPHASIS, SI4732.SET_AUDIOMUTE, SI4732.SET_SOFTMUTE, SI4732.RDS_INIT, SI4732.LOAD_PATCH, SI4732.GET_FREQUENCY, SI4732.GET_RSSI, SI4732.GET_SNR, SI4732.GET_STEREO, SI4732.RDS_PI, SI4732.RDS_PROGRAMTYPE, SI4732.RDS_STATION$, SI4732.PROGRAM_INFO$, SI4732.RDS_TIME$
+
+## references/libraries/regex.md  (11 KB)
+Manual section: Regular Expressions (RegEx)
+Detected names: REGEX.FIND, REGEX.MATCH, REGEX.GLOBALMATCH, regex.globalmatch
+
+## references/hardware/m5tough.md  (3 KB)
+Manual section: M5 Tough
+Detected names: FUNCTIONS, M5Tough.BatLevel, M5Tough.BatVoltage, M5Tough.BatCurrent, M5Tough.VinVoltage, M5Tough.VinCurrent, M5Tough.VBusVoltage, M5Tough.VBusCurrent, M5Tough.BatChgCurrent, M5Tough.BatPower, M5Tough.AxpTemp, M5Tough.ApsVoltage, M5Tough.AxpState, M5Tough.TftPower, M5Tough.SpeakerPower, M5Tough.SetBusPowerMode, M5Tough.PowerOff, M5Tough.LightSleep, M5Tough.DeepSleep
+
+## references/hardware/annexcam.md  (12 KB)
+Manual section: ANNEXCAM
+Detected names: ANNEXCAM, FUNCTIONALITY, TFT, QRCODE, ESPNOW, PID, ETHERNET, CONVERT, MQTT, OLED, APDS9960, BME280, INFRARED, PLAY, NEOPIXEL, VL53L0X, RFID, FREQUENCY, IOBUFFER, WDT, MPU9250, MPU6886, MPU6050, FUSION, BNO055, PCA9685, TM1637, MAXDISPLAY, BLUETOOTH, CCS811, HDC1080, TELEGRAM, PARAMETER, HTML, JSCALL, tft.init, tft.fill, tft.brightness, tft.rect
+
+## references/hardware/epaper.md  (6 KB)
+Manual section: ANNEXEPAPER for LILYGO T5 4.7” E-paper module
+Detected names: ANNEXEPAPER, EPAPER.SETUP, EPAPER.ON, EPAPER.OFF, EPAPER.CLS, EPAPER.CLEAR, EPAPER.REFRESH, EPAPER.PIXEL, EPAPER.LINE, EPAPER.RECT, EPAPER.CIRCLE, EPAPER.TEXT.ALIGN, EPAPER.TEXT.COLOR, EPAPER.TEXT.FONT, EPAPER.TEXT.DRAW, EPAPER.LOADFONT, EPAPER.BMP, EPAPER.QRCODE, EPAPER.SAVE, GRAPHIC, Bluetooth.delete, epaper.setup, epaper.cls, gui.init, gui.textline, gui.autorefresh, FUNCTIONALITY, TFT, QRCODE, ESPNOW, PID, ETHERNET, CONVERT, MQTT, OLED, APDS9960, BME280, INFRARED, PLAY, NEOPIXEL ...
+
+## references/language/05-peek-poke-conversions-constants-options.md  (10 KB)
+Manual section: PEEK and POKE FUNCTIONS
+Detected names: PEEK, POKE, FUNCTION, BAS.PEEK, BAS.PEEK16, BAS.PEEK8, BAS.POKE, BAS.POKE16, BAS.POKE8, pin.mode, bas.poke, CONVERSION, CONVERT.DEGC_TO_F, CONVERT.F_TO_DEGC, CONVERT.TO_IEEE754, CONVERT.FROM_IEEE754, CONVERT.MAP, CONVERT.TO_BCD, CONVERT.FROM_BCD, CONVERT.LIMITS, BAS, CONSTANT, BAS.VER, BAS.VER$, BAS.ERRLINE, BAS.ERRNUM, BAS.ERRMSG$, BAS.FILENAME$, BAS.RTCMEM$, BAS.SSID$, BAS.PASSWORD$, BAS.LOAD, BAS.RESETREASON, VALUE, BAS.WAKEUPREASON, BAS.DEVICE, BAS.TFT, OPTION, COMMAND, OPTION.BASE ...
+
+## references/reference/numeric-functions.md  (24 KB)
+Manual section: FUNCTIONS:
+Detected names: NUMERICAL, ABS, ACOS, ADC, APDS9960.SETUP, MODE, APDS9960.READGESTURE, VALUE, APDS9960.AMBIENT, APDS9960.RED, APDS9960.GREEN, APDS9960.BLUE, APDS9960.PROXIMITY, APDS9960.GESTUREGAIN, GAIN, APDS9960.GESTURELED, INTENSITY, ASC, ASIN, ATAN, ATAN2, BAS.VER, BAS.ERRLINE, BAS.ERRNUM, BME280.SETUP, BME280.ALT, BME280.HUM, BME280.QFE, BME280.QNH, BME280.TEMP, BNO055.SETUP, BNO055.HEADING, BNO055.PITCH, BNO055.ROLL, BNO055.VECTOR, PARAM, BNO055.CALIB, CINT, CONVERT.DEGC_TO_F, CONVERT.F_TO_DEGC ...
+
+## references/reference/string-functions.md  (24 KB)
+Manual section: STRING FUNCTIONS
+Detected names: STRING, BAS.ERRMSG$, BAS.FILENAME$, BAS.FTP$, BAS.PASSWORD$, BAS.RTCMEM$, BAS.SSID$, BAS.VER$, BIN$, BUTTON$, RETURN, CHECKBOX$, CHR$, CSSID$, DATE$, ESPNOW.ERROR$, ESPNOW.READ$, ESPNOW.REMOTE$, FILE.DIR$, FILE.READ$, HEX$, IMAGE$, IMAGEBUTTON$, IP$, IR.GET$, PARAM, JSON$, LCASE$, LED$, LEFT$, LISTBOX$, MAC$, METER$, MID$, MQTT.Message$, MQTT.Topic$, OCT$, PASSWORD$, REPLACE$, RFID.NUID$ ...
+
+## references/reference/commands.md  (60 KB)
+Manual section: COMMANDS:
+Detected names: AUTOREFRESH, BAS.LOAD, BAS.RTCMEM$, CLS, WLOG, CSS, COMMAND, COUNTER.RESET, COUNTER.SETUP, MODE, CSSEXTERNAL, DATA, DECR, DHT.SETUP, EMAIL.SETUP, NEW, EMAILASYNC, FILE.FROMBASE64, FILE.SAVE, FILE.TOBASE64, FUSION.INIT, FUSION.MADGWICK, PARAM, FUSION.MAHONY, FUSION.BETA, FUSION.ZETA, FUSION.KI, FUSION.KP, HTML, I2C.SETUP, I2C.BEGIN, I2C.END, I2C.REQFROM, I2C.READREGARRAY, I2C.ReadRegArray, i2c.begin, i2c.write, i2c.end, i2c.reqfrom, I2C.WRITE ...
+
+## references/reference/basic-keywords.md  (2 KB)
+Manual section: BASIC KEYWORDS
+Detected names: BASIC, CASE, DIM, ELSE, ELSEIF, END, ENDIF, EXIT, FOR, GOSUB, GOTO, LET, LOOP, NEXT, OFF, OUTPUT, PULLUP, PULLDOWN, REM, RETURN, SELECT, SPECIAL, STEP, SUB, THEN, UNTIL, WEND, WHILE
