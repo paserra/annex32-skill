@@ -1,5 +1,5 @@
 # annex32-skills
-Skills and examples for Annex32.
+AI Skills for Annex32.
 
 Usefull Links:
 https://cicciocb.com/links/
