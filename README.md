@@ -15,4 +15,4 @@ https://flasher.cicciocb.com/dist/index.html
 
 https://cicciocb.com/TERM/AnnexTerm.html
 
-The Annex firmware, including the AnnexToolKit and this manual, are Copyright 2017-2026 by Francesco Ceccarella (ciccioCB).
+The Annex firmware, including the AnnexToolKit and the manual, are Copyright 2017-2026 by Francesco Ceccarella (ciccioCB).
